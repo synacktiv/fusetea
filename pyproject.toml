@@ -9,9 +9,10 @@ description = "Collection of FUSE drivers for technologies that support partial 
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
-    "requests",
-    "fusepy",
     "beautifulsoup4",
+    "fusepy",
+    "lxml",
+    "requests",
     "urllib3",
 ]
 
